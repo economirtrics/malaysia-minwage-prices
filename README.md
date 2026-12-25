@@ -50,3 +50,6 @@ National inflation, and state-level shocks to a given item, are absorbed by `g_i
 - If cash transfers rose in the same months and places as the wage floor, this design may not separate the two. The result would then be descriptive.
 - District income is a proxy for exposure, not the share of workers below RM1,700.
 - The estimate is a relative effect. It does not measure how much the minimum wage raised prices nationally.
+
+## Author
+Amir Azlan ([LinkedIn](https://www.linkedin.com/in/amirazln/))
